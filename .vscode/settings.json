@@ -1,0 +1,16 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/venv_mac/bin/python",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/backend/venv_mac/lib/python3.9/site-packages"
+  ],
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.diagnosticMode": "workspace",
+  "basedpyright.analysis.typeCheckingMode": "basic",
+  "basedpyright.analysis.reportMissingImports": "warning",
+  "basedpyright.analysis.reportMissingTypeStubs": false,
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true
+  }
+}

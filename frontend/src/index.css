@@ -1,0 +1,307 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Design System - Material 3 Inspired
+ * All colors MUST be HSL format
+ * Dark mode optimized for enterprise-grade UI
+ */
+
+@layer base {
+  :root {
+    /* Background & Surface */
+    --bg: 230 50% 4%;
+    --bg-elevated: 230 40% 7%;
+    --background: 230 50% 4%;
+    --foreground: 210 20% 98%;
+
+    /* Cards & Elevated Surfaces */
+    --card: 230 40% 7%;
+    --card-foreground: 210 20% 98%;
+
+    --popover: 230 40% 7%;
+    --popover-foreground: 210 20% 98%;
+
+    /* Primary Accent (Indigo) */
+    --primary: 252 70% 58%;
+    --primary-foreground: 210 20% 98%;
+    --accent-primary: 252 70% 58%;
+    --accent-primary-soft: 252 45% 35%;
+
+    /* Secondary Accent (Cyan) */
+    --secondary: 188 95% 43%;
+    --secondary-foreground: 210 20% 98%;
+    --accent-secondary: 188 95% 43%;
+
+    /* Muted & Subtle */
+    --muted: 220 25% 18%;
+    --muted-foreground: 215 13% 50%;
+
+    /* Accent Colors */
+    --accent: 188 95% 43%;
+    --accent-foreground: 210 20% 98%;
+    --accent-glow: 142 71% 45%;
+
+    /* Status Colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 20% 98%;
+    --danger: 0 84% 60%;
+    --warning: 38 92% 50%;
+    --success: 142 71% 45%;
+
+    /* Borders & Inputs */
+    --border: 220 25% 18%;
+    --border-subtle: 220 25% 18%;
+    --input: 220 25% 18%;
+    --ring: 252 70% 58%;
+
+    /* Text Colors */
+    --text-primary: 210 20% 98%;
+    --text-secondary: 215 16% 65%;
+    --text-muted: 215 13% 50%;
+    --text-on-accent: 210 20% 98%;
+
+    /* Surface States */
+    --surface: 230 40% 7%;
+    --surface-hover: 230 35% 10%;
+
+    /* Border Radius - Premium rounded corners */
+    --radius: 1.25rem; /* 20px */
+
+    /* Premium Shadows with Glow */
+    --shadow-sm: 0 2px 8px 0 hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 16px 0 hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 8px 32px 0 hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 24px 0 hsl(252 70% 58% / 0.3);
+    --shadow-glow-secondary: 0 0 24px 0 hsl(188 95% 43% / 0.3);
+
+    /* Sidebar Colors */
+    --sidebar-background: 230 40% 7%;
+    --sidebar-foreground: 210 20% 98%;
+    --sidebar-primary: 252 70% 58%;
+    --sidebar-primary-foreground: 210 20% 98%;
+    --sidebar-accent: 188 95% 43%;
+    --sidebar-accent-foreground: 210 20% 98%;
+    --sidebar-border: 220 25% 18%;
+    --sidebar-ring: 252 70% 58%;
+  }
+
+  /* Light mode (optional, but keeping for theme toggle) */
+  .light {
+    --bg: 210 20% 98%;
+    --bg-elevated: 0 0% 100%;
+    --background: 210 20% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 252 70% 58%;
+    --primary-foreground: 0 0% 100%;
+    --accent-primary: 252 70% 58%;
+    --accent-primary-soft: 252 45% 35%;
+
+    --secondary: 188 95% 43%;
+    --secondary-foreground: 0 0% 100%;
+    --accent-secondary: 188 95% 43%;
+
+    --muted: 214 32% 91%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 188 95% 43%;
+    --accent-foreground: 0 0% 100%;
+    --accent-glow: 142 71% 45%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --danger: 0 84% 60%;
+    --warning: 38 92% 50%;
+    --success: 142 71% 45%;
+
+    --border: 214 32% 91%;
+    --border-subtle: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 252 70% 58%;
+
+    --text-primary: 222 47% 11%;
+    --text-secondary: 215 16% 47%;
+    --text-muted: 215 13% 50%;
+    --text-on-accent: 0 0% 100%;
+
+    --surface: 0 0% 100%;
+    --surface-hover: 214 32% 96%;
+
+    --shadow-sm: 0 1px 2px 0 hsl(222 47% 11% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(222 47% 11% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(222 47% 11% / 0.1);
+    --shadow-glow: 0 0 24px 0 hsl(252 70% 58% / 0.2);
+    --shadow-glow-secondary: 0 0 24px 0 hsl(188 95% 43% / 0.2);
+
+    /* Sidebar Colors (Light Mode) */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 252 70% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 188 95% 43%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 252 70% 58%;
+  }
+
+  /* Default to dark mode */
+  :root {
+    color-scheme: dark;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-[hsl(var(--bg))] text-[hsl(var(--text-primary))] font-sans antialiased;
+    font-family: 'Montserrat', 'Aboreto', 'Inter', system-ui, -apple-system, sans-serif;
+    background-image: 
+      radial-gradient(at 0% 0%, hsl(252 70% 58% / 0.1) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsl(188 95% 43% / 0.1) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+  
+  /* Apply Montserrat font to all headings and important text */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', 'Aboreto', 'Inter', system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+  }
+  
+  /* Apply to buttons and important UI elements */
+  button, .font-heading {
+    font-family: 'Montserrat', 'Aboreto', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  /* Montserrat for body text and general content */
+  p, span, div, a, input, textarea, select {
+    font-family: 'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  /* Smooth transitions for theme switching and interactions */
+  * {
+    transition-property: color, background-color, border-color, box-shadow, transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 200ms;
+  }
+}
+
+@layer utilities {
+  /* Premium Hover Effects */
+  .hover-lift {
+    @apply transition-all duration-300 ease-out;
+    @apply hover:shadow-lg hover:-translate-y-1 hover:shadow-[hsl(var(--accent-primary))]/20;
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300;
+    @apply hover:shadow-[0_0_24px_0_hsl(var(--accent-primary)/0.3)];
+  }
+
+  /* Glassmorphism Effect */
+  .glass-effect {
+    @apply bg-[hsl(var(--bg-elevated))]/80 backdrop-blur-xl;
+    @apply border border-[hsl(var(--border-subtle))]/50;
+    @apply shadow-lg;
+  }
+
+  .glass-card {
+    @apply glass-effect rounded-[20px] p-6;
+  }
+
+  /* Gradient Text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-[hsl(var(--accent-primary))] via-[hsl(var(--accent-secondary))] to-[hsl(var(--accent-glow))];
+    @apply bg-clip-text text-transparent;
+    @apply font-semibold;
+  }
+
+  .gradient-text-primary {
+    @apply bg-gradient-to-r from-[hsl(var(--accent-primary))] to-[hsl(var(--accent-primary))]/70;
+    @apply bg-clip-text text-transparent;
+  }
+
+  /* Premium Card Styles */
+  .premium-card {
+    @apply bg-[hsl(var(--bg-elevated))] rounded-[20px] p-6;
+    @apply border border-[hsl(var(--border-subtle))]/50;
+    @apply shadow-lg hover:shadow-xl;
+    @apply transition-all duration-300;
+  }
+
+  .premium-card-hover {
+    @apply premium-card hover-lift;
+  }
+
+  /* Section Spacing */
+  .section-spacing {
+    @apply py-20 px-4 md:px-8;
+  }
+
+  /* Glow Effects */
+  .glow-primary {
+    box-shadow: 0 0 24px 0 hsl(var(--accent-primary) / 0.3);
+  }
+
+  .glow-secondary {
+    box-shadow: 0 0 24px 0 hsl(var(--accent-secondary) / 0.3);
+  }
+
+  .glow-success {
+    box-shadow: 0 0 24px 0 hsl(var(--accent-glow) / 0.3);
+  }
+
+  /* Smooth Animations */
+  .animate-fade-in {
+    animation: fade-in 0.4s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scale-in 0.3s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 0.4s ease-out;
+  }
+
+  /* Premium Button Styles */
+  .btn-premium {
+    @apply rounded-[12px] px-6 py-3 font-medium;
+    @apply transition-all duration-300;
+    @apply hover:shadow-lg hover:shadow-[hsl(var(--accent-primary))]/30;
+    @apply active:scale-[0.98];
+  }
+
+  /* Text Styles */
+  .text-premium {
+    @apply text-[hsl(var(--text-primary))];
+  }
+
+  .text-premium-secondary {
+    @apply text-[hsl(var(--text-secondary))];
+  }
+
+  .text-premium-muted {
+    @apply text-[hsl(var(--text-muted))];
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
